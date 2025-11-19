@@ -3,23 +3,6 @@ import numpy as np
 import csv 
 import os
 
-print("Path at terminal when executing this file")
-print(os.getcwd() + "\n")
-
-print("This file path, relative to os.getcwd()")
-print(__file__ + "\n")
-
-print("This file full path (following symlinks)")
-full_path = os.path.realpath(__file__)
-print(full_path + "\n")
-
-print("This file directory and name")
-path, filename = os.path.split(full_path)
-print(path + ' --> ' + filename + "\n")
-
-print("This file directory only")
-print(os.path.dirname(full_path))
-
 
 def heat_diff_plot(dataset,model_soln,show= False):
     #initiailize position, time and diffusion
@@ -90,5 +73,6 @@ t = np.arange(0,1.0,0.01)
 x = np.arange(0,1,0.02032)
 
 spatial_temp_profile(L,r,x,show = True)
+
 
 time_temp_profile(L,r,t, show = True)
